@@ -1,4 +1,13 @@
 import { text, list } from "./core.js";
+export function chooseAgent(agents, officeAgent, preference) {
+	return (
+		[preference, officeAgent, "community/pollinations-ai/floret"].find((id) =>
+			agents.some((a) => a.id === id),
+		) ||
+		agents[0]?.id ||
+		""
+	);
+}
 export function shiftReport(raw) {
 	// Public agents can add tool activity and prose around their finished JSON.
 	const fenced =

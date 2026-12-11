@@ -74,9 +74,10 @@ export function parseObject(text) {
 	return value;
 }
 
-export async function catalog(query = "") {
+export async function catalog(query = "", key) {
 	const response = await fetch(`${API}/v1/models${query}`, {
 		credentials: "omit",
+		...(key ? { headers: { Authorization: `Bearer ${key}` } } : {}),
 	});
 	if (!response.ok)
 		throw new Error("The live model list is unavailable. Reload to try again.");

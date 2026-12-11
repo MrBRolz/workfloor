@@ -1,6 +1,6 @@
 import { catalog, chat, download, store, restore, showError } from "./core.js";
 import { companies } from "./companies.js";
-import { shiftReport, companyDraft, agentList } from "./model.js";
+import { shiftReport, companyDraft, agentList, chooseAgent } from "./model.js";
 const $ = (id) => document.getElementById(id),
 	connect = document.querySelector("polli-connect");
 let extra = restore("workfloor-offices", []),
@@ -22,7 +22,8 @@ let offices = [...companies, ...extra],
 	selected = offices[0],
 	agents = [],
 	current = null,
-	controller = null;
+	controller = null,
+	catalogRequest = 0;
 function persist() {
 	store("workfloor-jobs", jobs.slice(0, 50));
 }
@@ -86,9 +87,11 @@ function populateAgents() {
 		option.textContent = agent.name || agent.id;
 		select.append(option);
 	}
-	const preferred =
-		preferences[selected.id] || "community/pollinations-ai/floret";
-	if (agents.some((a) => a.id === preferred)) select.value = preferred;
+	select.value = chooseAgent(
+		agents,
+		selected.agentId,
+		preferences[selected.id],
+	);
 	$("run").disabled = false;
 	agentInfo();
 }
@@ -106,21 +109,27 @@ $("agent").onchange = () => {
 	agentInfo();
 };
 async function loadAgents() {
+	const requestId = ++catalogRequest;
 	$("reload-agents").disabled = true;
 	try {
-		agents = agentList(await catalog("?agent=true&limit=100"));
+		const available = agentList(
+			await catalog("?agent=true&limit=100", connect.apiKey),
+		);
+		if (requestId !== catalogRequest) return;
+		agents = available;
 		populateAgents();
 		if (!agents.length)
 			throw new Error(
 				"No Quest-enabled chat agents were returned. Refresh the live list later.",
 			);
 	} catch (e) {
-		showError($("status"), e);
+		if (requestId === catalogRequest) showError($("status"), e);
 	} finally {
-		$("reload-agents").disabled = false;
+		if (requestId === catalogRequest) $("reload-agents").disabled = false;
 	}
 }
 $("reload-agents").onclick = loadAgents;
+connect.addEventListener("change", loadAgents);
 $("turn").onclick = () => $("building").classList.toggle("turned");
 async function run(revision = false) {
 	if (controller) return;

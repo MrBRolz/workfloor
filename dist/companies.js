@@ -1,6 +1,7 @@
 export const companies = [
 	{
 		id: "small-hours",
+		agentId: "community/MrBRolz/workfloor-small-hours",
 		name: "Small Hours Studio",
 		description:
 			"Creative briefs, visual directions and clear prompts for small design projects.",
@@ -10,6 +11,7 @@ export const companies = [
 	},
 	{
 		id: "clear-desk",
+		agentId: "community/MrBRolz/workfloor-clear-desk",
 		name: "Clear Desk",
 		description:
 			"Turn a loose idea into a practical plan with explicit tradeoffs.",
@@ -19,6 +21,7 @@ export const companies = [
 	},
 	{
 		id: "field-notes",
+		agentId: "community/MrBRolz/workfloor-field-notes",
 		name: "Field Notes",
 		description:
 			"Research briefs that distinguish sources, evidence and open questions.",
@@ -28,6 +31,7 @@ export const companies = [
 	},
 	{
 		id: "good-copy",
+		agentId: "community/MrBRolz/workfloor-good-copy",
 		name: "Good Copy",
 		description:
 			"Useful copy, sharp editing and content ready for a human review.",
