@@ -1,0 +1,15 @@
+{
+  "checked_date": "2026-12-11",
+  "owner_github": "MrBRolz",
+  "visibility": "private",
+  "publisher_access": "pending: https://github.com/pollinations/pollinations/issues/21910",
+  "base_model": "openai/gpt-5.4-nano",
+  "mcp_servers": [],
+  "verification": "Created through the Pollinations dashboard; all four model IDs and Private labels were visible. Public was disabled. No inference requests were made from these new agents.",
+  "model_ids": [
+    "community/MrBRolz/workfloor-small-hours",
+    "community/MrBRolz/workfloor-clear-desk",
+    "community/MrBRolz/workfloor-field-notes",
+    "community/MrBRolz/workfloor-good-copy"
+  ]
+}
