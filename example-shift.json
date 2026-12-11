@@ -1,0 +1,26 @@
+{
+  "title": "Small Hours Creative Brief — Community Reading Room",
+  "summary": "A compact visual and spatial direction for a small community reading room: warm, quiet, layered lighting, comfortable informal seating, and signage that welcomes non-readers in. Written as a usable one-page brief for the owner, with three concrete design choices ready to act on.",
+  "deliverable": "CREATIVE BRIEF — Community Reading Room (Draft v1)\n\n1. PROJECT\nA small community reading room: a calm, shared space for reading, quiet study and low-key gathering. This brief defines audience, visual direction and three actionable design choices. It is a draft for the owner to approve or amend.\n\n2. AUDIENCE\nPrimary: neighborhood residents who want a quiet place to read or work — mixed ages, likely including students, remote workers and retirees. Secondary: passersby and first-time visitors who need to instantly understand what the room is for. Design implication: the space must serve both long, focused stays and short drop-ins, and must read as 'you may come in' from the doorway.\n\n3. VISUAL DIRECTION\nMood: warm, unhurried, secure — 'a good armchair in daylight', not a corporate co-working lounge.\nPalette: warm neutrals (paper, oatmeal, soft clay) with one deep accent (e.g., forest green or oxblood) used sparingly on chairs, signage or a feature wall.\nMaterials: wood, paper, textiles, ceramics — nothing glossy or cold.\nLight: layered lighting — soft ambient light overall, focused task light at reading seats, gentle accent light on displays. Avoid a single flat flood of overhead light; varied levels cue quiet behavior and make seats inviting (per MSR Design and the Delaware Ideas Book).\nTypography: one warm, humanist serif for headings and one clean sans for wayfinding. Friendly, not institutional.\n\n4. THREE CONCRETE DESIGN CHOICES\nA. A 'reading corner' of two to three relaxed, comfortable seats (armchairs or soft bench with cushions) clustered by the best natural-light window, each with its own adjustable task lamp. Comfortable, informal seating is the most consistently cited driver of welcoming reading spaces — prioritize it over shelving expansion.\nB. A layered lighting plan: dimmable warm ambient light (~2700–3000K), individual task lamps at every seat, and one accent light on a book display or community shelf. Budget line: lamps and dimmable fixtures, not a full rewire.\nC. A doorway-to-desk welcome system: a single hand-painted or printed sign at the entrance ('Reading Room — everyone welcome, sit anywhere'), plus small table-top cards naming the room's informal rules (quiet voices, drinks with lids ok). Keeps tone community-run rather than rule-book institutional.\n\n5. DELIVERABLES IMPLIED (next stage, on approval)\nOne-page floor sketch of the reading corner, a simple lighting/fixtures list, and a one-sheet signage template.\n\n6. SUCCESS MEASURES\nVisitors stay longer than one sitting; people rearrange chairs to sit together; the room is used during daytime 'dead hours'.",
+  "uncertainties": [
+    "Room dimensions, window positions and orientation — not yet seen or measured; the reading-corner placement (Choice A) is directional until verified.",
+    "Existing budget ceiling and whether lighting changes may touch wiring, or lamps only — assumed lamps/dimmable fixtures only.",
+    "Landlord or building constraints on wall colors, signage mounting, and opening hours.",
+    "Actual user profile: whether the audience skews to students, retirees or families — audience section is an informed assumption, not surveyed data.",
+    "Whether a coffee/tea point exists or is allowed ('drinks with lids ok' assumes it is)."
+  ],
+  "decisions": [
+    "Which accent color: forest green or oxblood (owner to pick — affects paint, cushions and signage).",
+    "How many relaxed seats can the budget and floor space support: two or three?",
+    "Signage production method: hand-painted by a local maker (warmer, cheaper) or printed template (faster, uniform)?",
+    "Is quiet-only the rule, or should one corner allow low conversation for small groups?"
+  ],
+  "id": "8545b915-9b4e-4f1c-8b0a-4bc09ccacf49",
+  "companyId": "small-hours",
+  "companyName": "Small Hours Studio",
+  "model": "community/pollinations-ai/floret",
+  "task": "Prepare a compact creative brief for a community reading room: audience, visual direction, three concrete design choices and one question for the owner.",
+  "date": "2026-12-11T05:21:19.442Z",
+  "status": "Held for review",
+  "ownerNote": "Demo review: hold this brief until room dimensions and the owner’s budget are confirmed."
+}

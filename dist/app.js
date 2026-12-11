@@ -8,6 +8,15 @@ let extra = restore("workfloor-offices", []),
 	preferences = restore("workfloor-agents", {});
 if (!Array.isArray(extra)) extra = [];
 if (!Array.isArray(jobs)) jobs = [];
+for (const job of jobs) {
+	if (job?.title !== "Agent draft" || typeof job.deliverable !== "string")
+		continue;
+	try {
+		Object.assign(job, shiftReport(job.deliverable));
+	} catch {
+		/* Keep plain-text drafts readable. */
+	}
+}
 if (!preferences || typeof preferences !== "object") preferences = {};
 let offices = [...companies, ...extra],
 	selected = offices[0],

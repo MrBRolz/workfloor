@@ -1,9 +1,14 @@
 import { text, list } from "./core.js";
 export function shiftReport(raw) {
+	// Public agents can add tool activity and prose around their finished JSON.
+	const fenced =
+		typeof raw === "string"
+			? [...raw.matchAll(/```json\s*([\s\S]*?)```/gi)].at(-1)?.[1]
+			: undefined;
 	const v =
 		typeof raw === "string"
 			? JSON.parse(
-					raw
+					(fenced ?? raw)
 						.trim()
 						.replace(/^```(?:json)?\s*/i, "")
 						.replace(/\s*```$/, ""),
