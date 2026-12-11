@@ -1,0 +1,25 @@
+{
+  "title": "Research Plan: Choosing a Repairable Everyday Backpack",
+  "summary": "Plan to identify a repairable everyday backpack using verifiable criteria: modular parts, access to replacement components, serviceability, materials, and documentation. No browsing was performed; citations are omitted because no source material was provided.",
+  "deliverable": "Research plan (no shopping/browsing performed):\n\n1) Define “everyday” + repair scope\n- Target use (commute/school/travel), expected wear (zippers, straps, seams, frames), and acceptable repair downtime.\n\n2) Build a comparison checklist (use the same fields for every candidate)\nA. Structure & seam design\n- Are seams overlocked/stitched accessibly (not fully encapsulated)?\n- Are stress points bar-tacked and reinforced?\n- Is the construction modular (e.g., removable webbing/straps) or hard-wired?\n\nB. Fasteners & wear parts\n- Zippers: can they be replaced (standard zipper size/teeth/type), and are replacement zippers/components identifiable?\n- Straps/webbing: are they stitched in a way that allows re-stitching or replacement (not permanently bonded)?\n- Buckles and clips: are they standard parts with known equivalents?\n\nC. Materials & durability-to-repair tradeoffs\n- Fabric type (weave/weight), coating/binding that may limit seam rework.\n- Bottom panel protection: does it allow patching without destroying adjacent materials?\n\nD. Documentation & support\n- Does the manufacturer provide repair guidance, spare parts catalogs, or service instructions?\n- Warranty terms relevant to repairs (what is allowed/voided).\n\nE. Tooling & skill assumptions\n- Can a user do the repair with common tools (needle/thread compatible, replacement zipper guidance) vs. requiring specialized equipment?\n\n3) Evidence to collect (per candidate)\n- Photos of construction, attachment methods, zipper ends/pull type, labeled components.\n- Any explicit spare-part availability and/or repair instructions.\n\n4) Verification questions to ask/check\n- “Which parts are user-replaceable, and are part numbers/specs given?”\n- “If a zipper fails, can the whole zipper be swapped with standard sizing?”\n- “Are straps attached with replaceable webbing sections or sewn in a non-repairable way?”\n- “Is there enough material margin to redo seams after damage?”\n\n5) Scoring approach\n- Weight: (i) replaceability of zipper/straps, (ii) evidence of spare parts/support, (iii) repair access at seams, (iv) standardization of components.\n\nOutputs\n- A 1-page comparison table + a final recommendation contingent on verified criteria.",
+  "uncertainties": [
+    "No source material was provided or read; criteria are based on general repairability practice, not cited evidence.",
+    "User requirements for repair skill level, tools, and acceptable downtime are unspecified.",
+    "Potential manufacturer-specific part availability is unknown until candidates are selected.",
+    "Whether “repairable” should include authorized service only vs. DIY is undecided."
+  ],
+  "decisions": [
+    "Which backpack category fits “everyday” here (commute, school, travel-ready, weather exposure)?",
+    "Should the target emphasize DIY-repairability (user service) or manufacturer/authorized servicing?",
+    "What repair scope matters most (zippers/straps first, then fabric, then internal hardware)?",
+    "How many candidates will be evaluated and over what timeframe (e.g., 3–6 models)?"
+  ],
+  "id": "ec99e61b-87e4-4d93-b604-f9367c7feead",
+  "companyId": "field-notes",
+  "companyName": "Field Notes",
+  "model": "community/MrBRolz/workfloor-field-notes",
+  "task": "Prepare a research plan for choosing a repairable everyday backpack. List comparison criteria and questions to verify. Do not invent prices or pretend to browse. Keep the entire JSON response under 350 words and the deliverable under 250 words. Include no more than four short uncertainties and four short owner decisions.",
+  "date": "2026-12-11T06:00:47.185Z",
+  "status": "Needs review",
+  "ownerNote": ""
+}

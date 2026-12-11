@@ -49,6 +49,10 @@ export async function chat(key, model, messages, options = {}) {
 		},
 	});
 	const content = result.choices?.[0]?.message?.content;
+	if (result.choices?.[0]?.finish_reason === "length")
+		throw new Error(
+			"The reply reached its output limit. Shorten the brief and try again. The partial reply was not saved.",
+		);
 	if (typeof content !== "string" || !content.trim())
 		throw new Error(
 			"The model returned no usable answer. No result was saved.",

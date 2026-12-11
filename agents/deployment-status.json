@@ -5,11 +5,12 @@
   "publisher_access": "pending: https://github.com/pollinations/pollinations/issues/21910",
   "base_model": "openai/gpt-5.4-nano",
   "mcp_servers": [],
-  "verification": "Created through the Pollinations dashboard; all four model IDs and Private labels were visible. Public was disabled. No inference requests were made from these new agents.",
+  "verification": "Dashboard shows all four agents Private under the linked GitHub identity @MrBRolz. All four were called successfully through Workfloor using the existing approved text-generation connection; complete reports were exported into examples/. Public remains disabled pending approval.",
   "model_ids": [
     "community/MrBRolz/workfloor-small-hours",
     "community/MrBRolz/workfloor-clear-desk",
     "community/MrBRolz/workfloor-field-notes",
     "community/MrBRolz/workfloor-good-copy"
-  ]
+  ],
+  "inference_verified": true
 }

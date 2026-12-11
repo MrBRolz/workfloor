@@ -1,0 +1,25 @@
+{
+  "title": "Clear Desk Plan: 1-Week Launch for a Free Neighborhood Book Exchange",
+  "summary": "A practical, one-week launch sequence for setting up a free book exchange with clear operational rules, simple marketing, and a risk-managed workflow. Includes tradeoffs (visibility vs. cost/time, free-for-all vs. controlled intake, staffed vs. self-serve). Draft is ready to run once key owner choices are confirmed.",
+  "deliverable": "One-week launch draft (sequence + checklist)\n\nAssumptions to confirm (no external actions taken):\n- Venue: a fixed, permissioned drop-off/collection location (e.g., lobby/community room).\n- Program model: “take a book / leave a book” with light moderation.\n\nDay 1 (Plan + permissions + materials)\n- Confirm location permission + any building rules.\n- Choose model: self-serve vs staffed check-in.\n- Finalize intake rules: acceptable condition, categories, “no textbooks/stolen items” (or alternatives).\n- Create signage text (rules, hours, contact).\n- Prepare lists: supplies, roles, and volunteer schedule (if any).\n\nDay 2 (Inventory + container readiness)\n- Create a simple tagging system: Genre/Category, Condition (OK/Needs repair), and count per shelf.\n- Set up two zones: “Incoming intake” and “Available shelves.”\n- Prepare a “gift shelf” for duplicates.\n\nDay 3 (Marketing + partner outreach)\n- Post flyers in 2–5 high-traffic spots; add QR to a simple info page (owner must provide URL later).\n- Outreach draft to local partners (library, schools, cafes)—owner decides who receives it.\n- Tradeoff: broader outreach increases interest but also increases untracked books.\n\nDay 4 (Soft opening)\n- Open to public for a short window; monitor flow.\n- Log issues: missing books, incorrect donations, damaged items.\n\nDay 5 (Adjust rules + restock)\n- Update signage based on Day 4 issues.\n- Move best-condition books to front shelves.\n- Tradeoff: strict curation reduces volume; loose intake increases “trash” risk.\n\nDay 6 (Full launch window)\n- Announce with a single launch message (owner to send/publish).\n- Ensure someone checks condition and tidiness.\n\nDay 7 (Stabilize + next steps)\n- Count intake/outflow; define restocking cadence.\n- Decide whether to continue weekly and what maintenance load is acceptable.\n\nOperational checklist (minimum)\n- Permissioned location\n- Intake/quality rules\n- Shelving layout + labels\n- Signage + hours\n- Monitoring plan (who checks, when)\n- Simple tracking (count by category)\n\nTrading constraints:\n- Self-serve = lower labor, higher cleanup risk.\n- Staffed = better quality control, more volunteer/time needs.\n- QR/online info = clearer rules, requires owner to host/publish.\n",
+  "uncertainties": [
+    "Which exact venue/location is available, with what permission/rules (hours, restrictions)?",
+    "Whether the exchange is self-serve or staffed (and who can cover shifts)?",
+    "What intake quality standard should be enforced (e.g., condition thresholds, exclusions)?",
+    "Whether an online page/URL exists for QR signage (or QR should be omitted)."
+  ],
+  "decisions": [
+    "Choose model: self-serve or staffed check-in for days 4–6 (what level of oversight is acceptable)?",
+    "Set intake rules: what books are accepted/excluded and how damaged books are handled?",
+    "Pick launch marketing scope: 1 venue-only flyers vs include partners (how many and who are they)?",
+    "Decide tracking level: do we just count totals weekly, or also categorize by genre?"
+  ],
+  "id": "73f6480e-77f1-4e48-a251-f1fbcb6f0e22",
+  "companyId": "clear-desk",
+  "companyName": "Clear Desk",
+  "model": "community/MrBRolz/workfloor-clear-desk",
+  "task": "Plan a one-week launch for a free neighborhood book exchange. Bring a checklist, a realistic sequence and the decisions that need the owner. Keep the entire JSON response under 350 words and the deliverable under 250 words. Include no more than four short uncertainties and four short owner decisions.",
+  "date": "2026-12-11T06:01:17.503Z",
+  "status": "Needs review",
+  "ownerNote": ""
+}

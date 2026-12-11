@@ -149,7 +149,7 @@ async function run(revision = false) {
 	$("status").classList.remove("error");
 	try {
 		$("status").textContent = `${selected.name} is preparing the work…`;
-		const context = `You are working at ${selected.name}, a project desk for ${selected.description}. Complete this brief: ${task}. Produce a finished usable draft, not a promise to do work later. Return JSON {title,summary,deliverable,uncertainties:[facts still to verify],decisions:[specific questions or choices for the owner]}. Keep the deliverable under 700 words. Be honest about sources and actions performed. Do not send messages, purchase, publish, commit code or change external state. If research is needed, cite sources you actually read; otherwise identify what needs checking. ${revision && current ? `Revise this earlier draft: ${current.deliverable}. Owner feedback: ${$("decision-note").value}` : ""}`;
+		const context = `You are working at ${selected.name}, a project desk for ${selected.description}. Complete this brief: ${task}. Produce a finished usable draft, not a promise to do work later. Return JSON {title,summary,deliverable,uncertainties:[facts still to verify],decisions:[specific questions or choices for the owner]}. Keep the entire JSON under 350 words and the deliverable under 250 words. Include at most four short uncertainties and four short owner decisions. Be honest about sources and actions performed. Do not send messages, purchase, publish, commit code or change external state. If research is needed, cite sources you actually read; otherwise identify what needs checking. ${revision && current ? `Revise this earlier draft: ${current.deliverable}. Owner feedback: ${$("decision-note").value}` : ""}`;
 		const answer = await chat(
 			connect.apiKey,
 			model,

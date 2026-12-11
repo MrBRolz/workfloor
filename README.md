@@ -14,7 +14,7 @@ The Connect Pollinations control uses official Pollinations Pay. Visitors author
 
 ## Implementation and privacy
 
-The catalog is fetched from `/v1/models?agent=true`; the default is `community/pollinations-ai/floret` when available. Each shift calls the selected published agent, not a mock. Tokens and enabled tools use the agent’s live rates. Four demo project desks and additional local offices are transparently labelled. Approval records a local human decision; it does not send outreach or perform external actions. Reports and office settings stay in localStorage. Public directory applications are manual GitHub issues, with no rent charge.
+The catalog is fetched from `/v1/models?agent=true`. A connected visitor sees private agents their key may use; an anonymous visitor sees only public agents. Each floor prefers its own `community/MrBRolz/workfloor-*` agent when available; otherwise it uses a public fallback such as Floret. Each shift calls the selected published agent, not a mock. Tokens and enabled tools use the agent’s live rates. Four demo project desks and additional local offices are transparently labelled. Approval records a local human decision; it does not send outreach or perform external actions. Reports and office settings stay in localStorage. Public directory applications are manual GitHub issues, with no rent charge.
 
 This is a browser-only static app with no application server or analytics. It loads the pinned official `@pollinations/ui@0.1.0-alpha.56` Connect component from jsDelivr and sends API requests directly to `gen.pollinations.ai`. Browser storage can be cleared through browser settings. Model prices and availability can change.
 

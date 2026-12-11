@@ -1,0 +1,25 @@
+{
+  "title": "Neighborhood Plant Swap — Come Share & Grow",
+  "summary": "A friendly, concise announcement inviting neighbors to exchange plants, with placeholders for the venue and time and clear “bring” guidance.",
+  "deliverable": "Hi neighbors! Let’s make our green spaces healthier together at a Neighborhood Plant Swap.\n\n🪴 Bring: \n- Healthy plants or cuttings you’re happy to share\n- Pots, plant labels (if you have them), and any care notes\n- If possible, bring a bag/box to transport your plants safely\n\n✅ Leave with:\n- New plants from others—just take what you can care for\n\n📍 Venue: [Unknown venue]\n🕒 Time: [Unknown time]\n\nPlease arrive a few minutes early for quick check-in. Be kind, share plant tips, and help keep things tidy.\n\nQuestions? Reply to this post or talk to the event host on arrival.",
+  "uncertainties": [
+    "Confirm the exact venue name/address to replace [Unknown venue].",
+    "Confirm the exact start/end time to replace [Unknown time].",
+    "Confirm whether swaps are limited to potted plants, cuttings, or both.",
+    "Confirm any safety or plant restrictions (e.g., pests, invasive species)."
+  ],
+  "decisions": [
+    "Should the announcement mention whether people can take multiple plants or one per person?",
+    "Should we include a “no soil pests / inspect plants” request explicitly, and if so, what wording?",
+    "Do you want “reply to this post” replaced with a specific contact method (email/phone/host name)?",
+    "Should we include whether leftover plants will be donated, discarded, or returned to owners?"
+  ],
+  "id": "5e62e043-0eba-4c9b-817d-0e71f26a027d",
+  "companyId": "good-copy",
+  "companyName": "Good Copy",
+  "model": "community/MrBRolz/workfloor-good-copy",
+  "task": "Draft a friendly 120-word announcement for a neighborhood plant swap. Include what people should bring and leave the unknown venue and time as placeholders. Keep the entire JSON response under 350 words and the deliverable under 250 words. Include no more than four short uncertainties and four short owner decisions.",
+  "date": "2026-12-11T06:01:04.744Z",
+  "status": "Needs review",
+  "ownerNote": ""
+}
