@@ -2,19 +2,19 @@
 
 [![Made with pollinations.ai](https://raw.githubusercontent.com/pollinations/pollinations/main/packages/ui/src/brand/badge-made-with.svg)](https://pollinations.ai/?ref=badge)
 
-A rotating tower of project companies. Published Pollinations agents bring finished drafts to the owner for human approval.
+A rotating tower of project desks where Pollinations agents prepare drafts for people to approve, hold or revise. Visitors use the public Floret fallback; the account owner can also use four private agents while Community Publisher Access is pending.
 
-[Open the app](https://workfloor-mrbrolz.glazeddog2.chatgpt.site) · [Quest #17999](https://github.com/pollinations/pollinations/issues/17999)
+[Open the app](https://workfloor-mrbrolz.glazeddog2.chatgpt.site) · [Catalog submission](https://github.com/pollinations/pollinations/issues/21908)
 
 ## Use it
 
-Turn the tower or choose a floor. Pick a live published agent, write a brief, connect Pollinations and run a shift. Review the returned work, approve or hold it with a note, revise it, and export the result. Browse the company directory or apply for a public office through the GitHub issue form.
+Turn the tower or choose a floor. Pick an available Pollinations agent, write a brief, connect Pollinations and run a shift. Review the returned work, approve or hold it with a note, revise it, and export the result. Browse the company directory or apply for a public office through the GitHub issue form.
 
 The Connect Pollinations control uses official Pollinations Pay. Visitors authorize their own generation budget and expiry. No shared provider key is bundled, no account-management permission is requested, and credentials are not written to this repository. Choose a small budget and short expiry on the consent screen. Requests may be billed even if you cancel them.
 
 ## Implementation and privacy
 
-The catalog is fetched from `/v1/models?agent=true`. A connected visitor sees private agents their key may use; an anonymous visitor sees only public agents. Each floor prefers its own `community/MrBRolz/workfloor-*` agent when available; otherwise it uses a public fallback such as Floret. Each shift calls the selected published agent, not a mock. Tokens and enabled tools use the agent’s live rates. Four demo project desks and additional local offices are transparently labelled. Approval records a local human decision; it does not send outreach or perform external actions. Reports and office settings stay in localStorage. Public directory applications are manual GitHub issues, with no rent charge.
+The catalog is fetched from `/v1/models?agent=true`. A connected visitor sees private agents their key may use; an anonymous visitor sees only public agents. Each floor prefers its own `community/MrBRolz/workfloor-*` agent when available; otherwise it uses the public Floret fallback. The four Workfloor agents are private pending [Community Publisher Access #21910](https://github.com/pollinations/pollinations/issues/21910). Each shift calls the selected live agent. Tokens and enabled tools use the agent’s live rates. Four demo project desks and additional local offices are transparently labelled. Approval records a local human decision; it does not send outreach or perform external actions. Reports and office settings stay in localStorage. Public directory applications are manual GitHub issues, with no rent charge.
 
 This is a browser-only static app with no application server or analytics. It loads the pinned official `@pollinations/ui@0.1.0-alpha.56` Connect component from jsDelivr and sends API requests directly to `gen.pollinations.ai`. Browser storage can be cleared through browser settings. Model prices and availability can change.
 
