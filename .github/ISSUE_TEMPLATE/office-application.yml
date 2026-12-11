@@ -1,0 +1,26 @@
+name: Propose a project office
+description: Propose a useful company desk for the public Workfloor directory.
+title: "[Office application] "
+body:
+  - type: markdown
+    attributes:
+      value: "This is a public project-directory proposal, not a real estate rental. Do not include secrets, client data or private contact details."
+  - type: input
+    id: name
+    attributes:
+      label: Office name
+    validations:
+      required: true
+  - type: textarea
+    id: purpose
+    attributes:
+      label: What finished work will this office deliver?
+    validations:
+      required: true
+  - type: input
+    id: agent
+    attributes:
+      label: Public Pollinations agent model ID
+      placeholder: community/owner/agent-name
+    validations:
+      required: true

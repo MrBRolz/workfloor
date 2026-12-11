@@ -1,0 +1,38 @@
+# Workfloor
+
+[![Made with pollinations.ai](https://raw.githubusercontent.com/pollinations/pollinations/main/packages/ui/src/brand/badge-made-with.svg)](https://pollinations.ai/?ref=badge)
+
+A rotating tower of project companies. Published Pollinations agents bring finished drafts to the owner for human approval.
+
+[Open the app](https://workfloor-mrbrolz.glazeddog2.chatgpt.site) · [Quest #17999](https://github.com/pollinations/pollinations/issues/17999)
+
+## Use it
+
+Turn the tower or choose a floor. Pick a live published agent, write a brief, connect Pollinations and run a shift. Review the returned work, approve or hold it with a note, revise it, and export the result. Browse the company directory or apply for a public office through the GitHub issue form.
+
+The Connect Pollinations control uses official Pollinations Pay. Visitors authorize their own generation budget and expiry. No shared provider key is bundled, no account-management permission is requested, and credentials are not written to this repository. Choose a small budget and short expiry on the consent screen. Requests may be billed even if you cancel them.
+
+## Implementation and privacy
+
+The catalog is fetched from `/v1/models?agent=true`; the default is `community/pollinations-ai/floret` when available. Each shift calls the selected published agent, not a mock. Tokens and enabled tools use the agent’s live rates. Four demo project desks and additional local offices are transparently labelled. Approval records a local human decision; it does not send outreach or perform external actions. Reports and office settings stay in localStorage. Public directory applications are manual GitHub issues, with no rent charge.
+
+This is a browser-only static app with no application server or analytics. It loads the pinned official `@pollinations/ui@0.1.0-alpha.56` Connect component from jsDelivr and sends API requests directly to `gen.pollinations.ai`. Browser storage can be cleared through browser settings. Model prices and availability can change.
+
+## Run locally
+
+Requires Node 22+ for tests and Python 3 for a static server. There is no build step or dependency install.
+
+```sh
+npm test
+python3 -m http.server 4311 --directory dist
+```
+
+Open http://localhost:4311. Camera and microphone features require localhost or HTTPS and explicit browser permission.
+
+## Validation
+
+`npm test` checks the core data and behavior independently of provider calls. Provider-connected end-to-end verification is documented in `VALIDATION.md`.
+
+## License
+
+MIT. Source by MrBRolz.
